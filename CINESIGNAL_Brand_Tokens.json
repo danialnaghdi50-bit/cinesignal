@@ -1,0 +1,28 @@
+{
+  "brand": "CINESIGNAL",
+  "version": "2.0",
+  "logo_reference": "Approved top horizontal logo in supplied identity image",
+  "colors": {
+    "charcoal": "#211E1B",
+    "warm_ivory": "#E8D7C0",
+    "muted_burgundy": "#873B35",
+    "warm_gray": "#71665B"
+  },
+  "typography": {
+    "headings": "Space Grotesk",
+    "english_text": "Inter",
+    "technical_labels": "IBM Plex Mono",
+    "persian": "Vazirmatn"
+  },
+  "visual_direction": [
+    "Modern Analog",
+    "Cinematic Dark",
+    "Editorial Minimalism"
+  ],
+  "logo_rules": [
+    "Use supplied official transparent PNG or SVG",
+    "Do not redraw, distort, recolor, rotate, or add effects",
+    "Preserve original proportions and negative space"
+  ],
+  "logo_note": "SVG is a reference trace from the supplied raster artwork; inspect at small sizes before production."
+}
